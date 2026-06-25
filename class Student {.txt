@@ -1,0 +1,27 @@
+class Student {
+    int age = 20;
+    double marks = 85.5;
+
+    void calculate() {
+        // Arithmetic operations
+        double addition = age + marks;
+        double subtraction = marks - age;
+        double multiplication = age * marks;
+        double division = marks / age;
+
+        System.out.println("Age: " + age);
+        System.out.println("Marks: " + marks);
+
+        System.out.println("Addition: " + addition);
+        System.out.println("Subtraction: " + subtraction);
+        System.out.println("Multiplication: " + multiplication);
+        System.out.println("Division: " + division);
+    }
+}
+
+public class InstanceVariableDemo {
+    public static void main(String[] args) {
+        Student s = new Student(); // Object creation
+        s.calculate();
+    }
+}

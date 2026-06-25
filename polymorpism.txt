@@ -1,0 +1,50 @@
+class Human {
+    // Method Overloading (compile-time polymorphism)
+    void sound() {
+        System.out.println(" hey Guys..! Now speak...");
+    }
+    void sound(String type) {
+        System.out.println("Animal sound: " + type);
+    }
+}
+class Dog extends Human {
+    @Override
+    void sound(String type) {
+        System.out.println("Dog barking is: " + type);
+    }
+}
+class lion extends Human {
+    @Override
+    void sound(String type) {
+         System.out.println("Lion roaring is:" + type);
+    }
+}
+class duck extends Human {
+    @Override
+    void sound(String type) {
+        System.out.println("Duck  quacking is:" + type);
+    }
+}
+class cat extends Human {
+    @Override 
+    void sound(String type) {
+        System.out.println("Cat meowing is:" + type);
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Human a = new Human();
+        Dog b = new Dog();
+        lion l = new lion();
+        duck d = new duck();
+        cat c = new cat();
+
+        a.sound();
+        a.sound("Generic");
+        b.sound("Loud");
+        l.sound(" anger");
+        d.sound("sweet");
+        c.sound(" soft");
+    
+    }
+}
